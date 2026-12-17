@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-AGHRB4JF-CfEv7Rxp.js?dpl=dpl_FgJduPUqJbyzx3iAeVQCBTkgUNoP";import{st as t}from"./Serializer-DNJS-Tt5.js?dpl=dpl_FgJduPUqJbyzx3iAeVQCBTkgUNoP";var n=e((e,n)=>{let r;return n===`sandbox`&&(r=t(`#i`+e)),t(n===`sandbox`?r.nodes()[0].contentDocument.body:`body`).select(`[id="${e}"]`)},`getDiagramElement`);export{n as t};

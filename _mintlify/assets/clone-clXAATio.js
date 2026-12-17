@@ -1,0 +1,1 @@
+import{t as e}from"./_baseClone-g8WLx624.js?dpl=dpl_FgJduPUqJbyzx3iAeVQCBTkgUNoP";var t=4;function n(n){return e(n,t)}export{n as t};

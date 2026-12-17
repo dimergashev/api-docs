@@ -1,0 +1,123 @@
+/* Inline search (see inline-search.js). The field repeats the site's own
+   #search-bar-entry rules (custom CSS of skrooge-ai.mintlify.site), so it looks
+   exactly like the original trigger; only typing and the dropdown are new. */
+
+#search-bar-entry.isearch-hidden-trigger {
+  display: none !important;
+}
+
+.isearch {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  height: 48px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--sk-radius-field);
+  background: var(--sk-color-secondary);
+  box-shadow: none;
+  outline: none;
+  font: 400 16px/22px var(--sk-font-body);
+  color: var(--sk-color-caption);
+  cursor: text;
+  pointer-events: auto;
+}
+.isearch:focus-within {
+  outline: 2px solid var(--sk-color-primary);
+  outline-offset: -2px;
+}
+
+.isearch__left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+
+.isearch__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: inherit;
+  color: var(--sk-color-ink);
+  -webkit-appearance: none;
+  appearance: none;
+}
+.isearch__input::placeholder {
+  color: var(--sk-color-caption);
+  opacity: 1;
+}
+.isearch__input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.isearch__list {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  max-height: min(60vh, 480px);
+  overflow-y: auto;
+  padding: 8px;
+  border-radius: var(--sk-radius-menu);
+  background: var(--sk-color-surface);
+  box-shadow: var(--sk-shadow-menu);
+  text-align: left;
+  white-space: normal;
+}
+.isearch__list[hidden] {
+  display: none;
+}
+
+.isearch__item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: var(--sk-radius-item);
+  color: var(--sk-color-ink);
+  text-decoration: none;
+}
+.isearch__item.is-active {
+  background: var(--sk-color-secondary);
+}
+
+.isearch__path {
+  /* same as the breadcrumb above a page title */
+  font: 400 14px/20px var(--sk-font-body);
+  color: var(--sk-color-caption);
+}
+.isearch__title {
+  /* body size, bold */
+  font: 600 16px/22px var(--sk-font-body);
+}
+.isearch__snippet {
+  /* body, like the left navigation and "On this page" */
+  font: 400 16px/22px var(--sk-font-body);
+  color: var(--sk-color-caption);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.isearch__item mark {
+  background: none;
+  color: var(--sk-color-primary);
+  font-weight: 600;
+}
+
+.isearch__empty {
+  padding: 12px;
+  font-size: 14px;
+  color: var(--sk-color-caption);
+}

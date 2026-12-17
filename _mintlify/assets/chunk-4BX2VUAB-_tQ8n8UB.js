@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-AGHRB4JF-Bu-sSK9L.js?dpl=dpl_FgJduPUqJbyzx3iAeVQCBTkgUNoP";function t(e,t){e.accDescr&&t.setAccDescription?.(e.accDescr),e.accTitle&&t.setAccTitle?.(e.accTitle),e.title&&t.setDiagramTitle?.(e.title)}e(t,`populateCommonDb`);export{t};

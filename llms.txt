@@ -1,0 +1,17 @@
+# Skrooge
+
+> Documentation for the Skrooge API: accounting data, documents and ledgers over HTTP.
+
+- [Skrooge API](https://skrooge-ai.mintlify.app/index.md): Accounting that keeps itself current — over HTTP.
+- [Quickstart](https://skrooge-ai.mintlify.app/quickstart.md): From nothing to a verified call in three steps.
+- [Errors](https://skrooge-ai.mintlify.app/errors.md): One shape, stable codes, an explicit verdict on retrying.
+- [Docs for agents](https://skrooge-ai.mintlify.app/agents.md): These pages are machine-readable on purpose.
+- [Overview](https://skrooge-ai.mintlify.app/api-reference/overview.md): Servers, authentication and the conventions every endpoint follows.
+- [Ping](https://skrooge-ai.mintlify.app/api-reference/system/ping.md): Liveness probe. Answers `200` with an empty object while the API is serving traffic.
+
+## OpenAPI Specs
+
+- [skrooge-public](/specs/skrooge-public.json)
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
